@@ -1,0 +1,13 @@
+name: Something is wrong
+description: A song will not play, a gesture does nothing, a screen looks off
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened, description: "What you did, what you expected, and what you saw instead. A picture helps." }
+    validations: { required: true }
+  - type: dropdown
+    attributes: { label: Music source, options: [Spotify, Apple Music, Music files, Does not matter] }
+    validations: { required: true }
+  - type: input
+    attributes: { label: macOS version, placeholder: "15.5" }
+    validations: { required: true }

@@ -1,0 +1,8 @@
+.build/
+build/
+renders/
+shots/
+.DS_Store
+*.blend
+*.blend1
+__pycache__/
